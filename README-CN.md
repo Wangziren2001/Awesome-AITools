@@ -72,6 +72,7 @@
 | 名称 | 说明 | 链接 | 费用 | 
 | ---- | ----------------------------- | --- | --- | 
 | Fliki | 將文字生成音频和视频的网站 | https://fliki.ai | 免費/付費 |
+| videos.social | 把博客、PDF 和提示词变成可编辑的无脸视频 | https://videos.social/?utm_source=wangziren2001-awesome-aitools&utm_medium=directory&utm_campaign=listing-wave-d | 免費/付費 |
 | d-id | 根据文字生成数字人的配音视频 | https://studio.d-id.com | 付費，用一定的免费试用额度 |
 | whisper | OpenAPI 开源的通过大规模的弱监督进行鲁棒性的语音识别的模型 | https://github.com/openai/whisper | 免费 |
 | buzz | 基于OpenAI的Whisper识别语音并生成字幕的开源桌面软件 | https://github.com/chidiwilliams/buzz | 免费 |

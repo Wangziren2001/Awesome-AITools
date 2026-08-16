@@ -71,6 +71,7 @@ This repo collects AI-related utilities.
 | Name | Description | Link | Fee |
 | ---- | ----------------------------- | --- | --- |
 | Fliki | A website that converts text into audio and video | https://fliki.ai | Free/Paid |
+| videos.social | Turn blogs, PDFs, and prompts into editable faceless videos | https://videos.social/?utm_source=wangziren2001-awesome-aitools&utm_medium=directory&utm_campaign=listing-wave-d | Free/Paid |
 | d-id | Generate digital human dubbing video based on text | https://studio.d-id.com | Paid, use a certain amount of free trial |
 | whisper | OpenAPI open source robust speech recognition model through large-scale weak supervision | https://github.com/openai/whisper | Free |
 | buzz | An open source desktop software based on OpenAI's Whisper to recognize speech and generate subtitles | https://github.com/chidiwilliams/buzz | Free |
